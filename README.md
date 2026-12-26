@@ -57,7 +57,44 @@
 
 - **Windows Pro Installer GUI**: Run **`AlienNetworkSolution_Setup_x64.exe`** (64-bit) or **`AlienNetworkSolution_Setup_x86.exe`** (32-bit) for a full Setup Wizard with Desktop/Start Menu shortcuts and Uninstaller.
 - **Windows Portable Edition**: Double-click **`start.bat`** (automatically elevates to Administrator and launches `AlienNetworkSolution.exe`).
-- **Linux / macOS**: Run the published `AlienNetworkProCLI` binary with `sudo` for interface/hostname updates.
+
+### How to Install & Run on Linux (Ubuntu, Debian, Kali, Fedora, Arch)
+
+No `.NET` runtime or external installer is required — `AlienNetworkProCLI` is completely self-contained.
+
+1. **Download & extract the Linux release:**
+   ```bash
+   mkdir -p ~/alien-network-pro && cd ~/alien-network-pro
+   wget https://github.com/alien-software-development/AlienNetworkSolution/releases/download/v2.1.0/AlienNetworkProCLI-linux-x64.zip
+   unzip AlienNetworkProCLI-linux-x64.zip
+   chmod +x AlienNetworkProCLI
+   ```
+2. **Optional — Install globally as a system command (`alien-network-pro`):**
+   ```bash
+   sudo install -m 755 AlienNetworkProCLI /usr/local/bin/alien-network-pro
+   sudo alien-network-pro
+   ```
+3. **Or run directly from the folder (requires `sudo` for MAC/hostname changes):**
+   ```bash
+   sudo ./AlienNetworkProCLI
+   ```
+   *(Quick status check without root: `./AlienNetworkProCLI --status`)*
+
+4. **Uninstall on Linux:**
+   ```bash
+   sudo rm -f /usr/local/bin/alien-network-pro
+   rm -rf ~/alien-network-pro
+   ```
+
+> **Note:** Uses standard Linux `ip` (`iproute2`) for MAC spoofing and `hostnamectl` / `arp`. For Wi-Fi SSID auto-detection, `wireless-tools` (`iwgetid`) or `NetworkManager` (`nmcli`) is used if installed.
+
+### How to Run on macOS (Apple Silicon)
+
+```bash
+unzip AlienNetworkProCLI-osx-arm64.zip
+chmod +x AlienNetworkProCLI
+sudo ./AlienNetworkProCLI
+```
 
 ---
 
