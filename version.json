@@ -1,0 +1,9 @@
+{
+  "version": "2.1.0",
+  "channel": "Stable",
+  "releaseTitle": "Alien Network Solution Pro v2.1.0",
+  "publishedAt": "2026-12-27",
+  "downloadUrl": "https://github.com/alien-software-development/AlienNetworkSolution/releases/latest/download/AlienNetworkSolution.exe",
+  "sha256": "",
+  "releaseNotes": "Pro Edition v2.1.0: Cross-Platform Support (Windows 64/32-bit, macOS, Linux), Dynamic Addons & Plugins Sidebar, Cryptographic .alien License Protection (Free 1-Year Developer-Signed), Upstream SOCKS5/HTTP Public IP Masking Tunnel with Live IP Verification, Per-SSID Wi-Fi Auto-Profiles, Live ARP & Gateway Guard, Hostname Cloak, Encrypted Local Vault, Maximize Support, and Fixed DataGrid Headers."
+}
