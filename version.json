@@ -1,9 +1,9 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "channel": "Stable",
-  "releaseTitle": "Alien Network Solution Pro v2.1.0",
+  "releaseTitle": "Alien Network Solution Pro v2.2.0",
   "publishedAt": "2026-12-27",
   "downloadUrl": "https://github.com/alien-software-development/AlienNetworkSolution/releases/latest/download/AlienNetworkSolution.exe",
   "sha256": "",
-  "releaseNotes": "Pro Edition v2.1.0: Cross-Platform Support (Windows 64/32-bit, macOS, Linux), Dynamic Addons & Plugins Sidebar, Cryptographic .alien License Protection (Free 1-Year Developer-Signed), Upstream SOCKS5/HTTP Public IP Masking Tunnel with Live IP Verification, Per-SSID Wi-Fi Auto-Profiles, Live ARP & Gateway Guard, Hostname Cloak, Encrypted Local Vault, Maximize Support, and Fixed DataGrid Headers."
+  "releaseNotes": "Pro Edition v2.2.0 (Cybersecurity Learner & Expert Suite): 1-Click Free Encrypted Tor 3-Hop Onion Tunnel + NEWNYM IP Rotation + SSH -D + Cloudflare WARP + WinINet Proxy Refresh, SSID Auto-Cloak Live Nearby & Saved Wi-Fi Scanner + Evil-Twin Detection, ARP & MITM Guard Post-Scan Remediation (Flush ARP, Pin Static Gateway, Baseline Drift Watchdog), Instant Active+TCP/IP+DHCP Hostname Cloak with OS Personas, AI Pro Engine Provider Demos (Offline, DeepSeek, Google Gemini, OpenAI, Groq, OpenRouter Free, GitHub Models, Ollama, LM Studio), and 4 New Pro Cybersecurity Addons (DNS & DoH Leak Shield, Port & Socket Recon, Cyber Net Forensic Toolkit, Firewall & Kill-Switch Guard)."
 }
